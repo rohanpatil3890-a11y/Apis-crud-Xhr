@@ -129,8 +129,9 @@ function onremove(ele){
         Swal.fire({
   title: "Do you want to remove the post?",
   showCancelButton: true,
-  confirmButtonText: "Save",
-  denyButtonText: `Remove`
+  confirmButtonText: "Remove",
+  denyButtonText: `Remove`,
+  confirmButtonColor: "#e03131"
 }).then((result) => {
   if (result.isConfirmed) {
    
