@@ -159,7 +159,9 @@ function onremove(ele){
     xhr.send(null);
 
   }
+  snackbar("Done", "success");
 });
+
 
 }
 
